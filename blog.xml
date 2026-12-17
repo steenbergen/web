@@ -9,13 +9,14 @@
 <link>https://steenbergen.github.io/web/blog.html</link>
 <atom:link href="https://steenbergen.github.io/web/blog.xml" rel="self" type="application/rss+xml"/>
 <description>Personal academic website</description>
-<generator>quarto-1.10.19</generator>
+<generator>quarto-1.11.9</generator>
 <lastBuildDate>Sun, 01 Nov 2026 23:00:00 GMT</lastBuildDate>
 <item>
   <title>Population-averaged predictions from multilevel probit models</title>
   <dc:creator>Marco Steenbergen</dc:creator>
   <link>https://steenbergen.github.io/web/posts/multilevel-binary/</link>
   <description><![CDATA[ 
+
 
 
 
@@ -575,7 +576,7 @@ font-style: inherit;">fill</span><span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">:</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#c97b2a"</span><span class="op" style="color: #5E5E5E;
+font-style: inherit;">"#0072B2"</span><span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span> <span class="dt" style="color: #AD0000;
 background-color: null;
@@ -614,7 +615,7 @@ font-style: inherit;">stroke</span><span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">:</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#1f2318"</span><span class="op" style="color: #5E5E5E;
+font-style: inherit;">"#10243E"</span><span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span> <span class="dt" style="color: #AD0000;
 background-color: null;
@@ -653,7 +654,7 @@ font-style: inherit;">stroke</span><span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">:</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#1f2318"</span><span class="op" style="color: #5E5E5E;
+font-style: inherit;">"#10243E"</span><span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span> <span class="dt" style="color: #AD0000;
 background-color: null;
@@ -676,7 +677,7 @@ font-style: inherit;">stroke</span><span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">:</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#c97b2a"</span>})<span class="op" style="color: #5E5E5E;
+font-style: inherit;">"#0072B2"</span>})<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span></span>
 <span id="cb3-195">    Plot<span class="op" style="color: #5E5E5E;
@@ -715,7 +716,7 @@ font-style: inherit;">fill</span><span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">:</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#c97b2a"</span><span class="op" style="color: #5E5E5E;
+font-style: inherit;">"#0072B2"</span><span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span> <span class="dt" style="color: #AD0000;
 background-color: null;
@@ -1107,7 +1108,7 @@ font-style: inherit;">linetype =</span> type),</span>
 background-color: null;
 font-style: inherit;">colour =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#1f2318"</span>, <span class="at" style="color: #657422;
+font-style: inherit;">"#10243E"</span>, <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">linewidth =</span> <span class="fl" style="color: #AD0000;
 background-color: null;
@@ -1142,7 +1143,7 @@ font-style: inherit;">*</span> se),</span>
 background-color: null;
 font-style: inherit;">colour =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#c97b2a"</span>) <span class="sc" style="color: #5E5E5E;
+font-style: inherit;">"#0072B2"</span>) <span class="sc" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">+</span></span>
 <span id="cb5-39">    <span class="fu" style="color: #4758AB;
@@ -1214,7 +1215,7 @@ font-style: inherit;">element_rect</span>(<span class="at" style="color: #657422
 background-color: null;
 font-style: inherit;">fill =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#faf7f2"</span>, <span class="at" style="color: #657422;
+font-style: inherit;">"#FFFFFF"</span>, <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">colour =</span> <span class="cn" style="color: #8f5902;
 background-color: null;
@@ -1227,7 +1228,7 @@ font-style: inherit;">element_rect</span>(<span class="at" style="color: #657422
 background-color: null;
 font-style: inherit;">fill =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#faf7f2"</span>, <span class="at" style="color: #657422;
+font-style: inherit;">"#FFFFFF"</span>, <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">colour =</span> <span class="cn" style="color: #8f5902;
 background-color: null;
@@ -1791,7 +1792,7 @@ font-style: inherit;">ymax =</span> hi),</span>
 background-color: null;
 font-style: inherit;">fill =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#1f2318"</span>, <span class="at" style="color: #657422;
+font-style: inherit;">"#10243E"</span>, <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">alpha =</span> <span class="fl" style="color: #AD0000;
 background-color: null;
@@ -1813,7 +1814,7 @@ font-style: inherit;">"Plug-in"</span>),</span>
 background-color: null;
 font-style: inherit;">colour =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#1f2318"</span>, <span class="at" style="color: #657422;
+font-style: inherit;">"#10243E"</span>, <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">linewidth =</span> <span class="fl" style="color: #AD0000;
 background-color: null;
@@ -1835,7 +1836,7 @@ font-style: inherit;">"Population-averaged"</span>),</span>
 background-color: null;
 font-style: inherit;">colour =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#1f2318"</span>, <span class="at" style="color: #657422;
+font-style: inherit;">"#10243E"</span>, <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">linewidth =</span> <span class="fl" style="color: #AD0000;
 background-color: null;
@@ -1870,7 +1871,7 @@ font-style: inherit;">*</span> se),</span>
 background-color: null;
 font-style: inherit;">colour =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#c97b2a"</span>) <span class="sc" style="color: #5E5E5E;
+font-style: inherit;">"#0072B2"</span>) <span class="sc" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">+</span></span>
 <span id="cb7-49">  <span class="fu" style="color: #4758AB;
@@ -1935,7 +1936,7 @@ font-style: inherit;">element_rect</span>(<span class="at" style="color: #657422
 background-color: null;
 font-style: inherit;">fill =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#faf7f2"</span>, <span class="at" style="color: #657422;
+font-style: inherit;">"#FFFFFF"</span>, <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">colour =</span> <span class="cn" style="color: #8f5902;
 background-color: null;
@@ -1948,7 +1949,7 @@ font-style: inherit;">element_rect</span>(<span class="at" style="color: #657422
 background-color: null;
 font-style: inherit;">fill =</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"#faf7f2"</span>, <span class="at" style="color: #657422;
+font-style: inherit;">"#FFFFFF"</span>, <span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">colour =</span> <span class="cn" style="color: #8f5902;
 background-color: null;
