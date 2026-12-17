@@ -1,0 +1,11 @@
+```{=html}
+<div class="lucid-cards list">
+<% for (const item of items) { %>
+  <article class="lucid-card<%= item.pending ? ' pending' : '' %>" <%= metadataAttrs(item) %>>
+    <h2 class="listing-title"><a href="<%- item.path %>"><%= item.title %></a></h2>
+    <p class="listing-description"><%= item.description %></p>
+    <% if (item.pending) { %><p class="lucid-pending"><%= item.pending %></p><% } %>
+  </article>
+<% } %>
+</div>
+```

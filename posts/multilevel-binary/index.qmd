@@ -62,14 +62,14 @@ z <- seq(-3, 3, 0.01)
 p <- pnorm(z)
 plot_df <- cbind.data.frame(z, p)
 ggplot(plot_df, aes(x = z, y = p)) +
-  geom_line(linewidth = 1, colour = "#1f2318") +
+  geom_line(linewidth = 1, colour = "#10243E") +
   labs(x = expression(eta[ij]), y = "Pr(y = 1)") +
   geom_vline(xintercept = 0) +
   geom_hline(yintercept = 0.5, linetype = "dashed") +
   theme_minimal() +
   theme(
-    plot.background  = element_rect(fill = "#faf7f2", colour = NA),
-    panel.background = element_rect(fill = "#faf7f2", colour = NA)
+    plot.background  = element_rect(fill = "#FFFFFF", colour = NA),
+    panel.background = element_rect(fill = "#FFFFFF", colour = NA)
   )
 ```
 
@@ -189,11 +189,11 @@ Plot.plot({
   y: {label: "Pr(y = 1)", domain: [0, 1]},
   marks: [
     Plot.ruleY([0.5], {stroke: "#999", strokeDasharray: "2 3"}),
-    Plot.areaY(grid, {x: "g", y1: "plugin", y2: "popavg", fill: "#c97b2a", fillOpacity: 0.35}),
-    Plot.line(grid, {x: "g", y: "plugin", stroke: "#1f2318", strokeDasharray: "5 4"}),
-    Plot.line(grid, {x: "g", y: "popavg", stroke: "#1f2318", strokeWidth: 2}),
-    Plot.ruleX([gam], {stroke: "#c97b2a"}),
-    Plot.dot([{y: pPlug}, {y: pPop}], {x: gam, y: "y", fill: "#c97b2a", r: 4})
+    Plot.areaY(grid, {x: "g", y1: "plugin", y2: "popavg", fill: "#0072B2", fillOpacity: 0.35}),
+    Plot.line(grid, {x: "g", y: "plugin", stroke: "#10243E", strokeDasharray: "5 4"}),
+    Plot.line(grid, {x: "g", y: "popavg", stroke: "#10243E", strokeWidth: 2}),
+    Plot.ruleX([gam], {stroke: "#0072B2"}),
+    Plot.dot([{y: pPlug}, {y: pPop}], {x: gam, y: "y", fill: "#0072B2", r: 4})
   ]
 })
 ```
@@ -263,10 +263,10 @@ plot_sim <- function(curves, emp) {
                                     "Approximation")))
   ggplot() +
     geom_line(data = long, aes(x1, p, linetype = type),
-              colour = "#1f2318", linewidth = 0.8) +
+              colour = "#10243E", linewidth = 0.8) +
     geom_pointrange(data = emp,
                     aes(x1, p, ymin = p - 1.96 * se, ymax = p + 1.96 * se),
-                    colour = "#c97b2a") +
+                    colour = "#0072B2") +
     scale_linetype_manual(values = c("Plug-in" = "dashed",
                                      "Population-averaged" = "solid",
                                      "Approximation" = "dotted")) +
@@ -274,8 +274,8 @@ plot_sim <- function(curves, emp) {
     theme_minimal() +
     theme(
       legend.position = "bottom",
-      plot.background  = element_rect(fill = "#faf7f2", colour = NA),
-      panel.background = element_rect(fill = "#faf7f2", colour = NA)
+      plot.background  = element_rect(fill = "#FFFFFF", colour = NA),
+      panel.background = element_rect(fill = "#FFFFFF", colour = NA)
     )
 }
 ```
@@ -393,22 +393,22 @@ emp <- d |>
 
 ggplot() +
   geom_ribbon(data = curves, aes(x1, ymin = lo, ymax = hi),
-              fill = "#1f2318", alpha = 0.15) +
+              fill = "#10243E", alpha = 0.15) +
   geom_line(data = curves, aes(x1, plug_in, linetype = "Plug-in"),
-            colour = "#1f2318", linewidth = 0.8) +
+            colour = "#10243E", linewidth = 0.8) +
   geom_line(data = curves, aes(x1, pop_avg, linetype = "Population-averaged"),
-            colour = "#1f2318", linewidth = 0.8) +
+            colour = "#10243E", linewidth = 0.8) +
   geom_pointrange(data = emp,
                   aes(x1, p, ymin = p - 1.96 * se, ymax = p + 1.96 * se),
-                  colour = "#c97b2a") +
+                  colour = "#0072B2") +
   scale_linetype_manual(values = c("Plug-in" = "dashed",
                                    "Population-averaged" = "solid")) +
   labs(x = expression(x[1]), y = "Pr(y = 1)", linetype = NULL) +
   theme_minimal() +
   theme(
     legend.position = "bottom",
-    plot.background  = element_rect(fill = "#faf7f2", colour = NA),
-    panel.background = element_rect(fill = "#faf7f2", colour = NA)
+    plot.background  = element_rect(fill = "#FFFFFF", colour = NA),
+    panel.background = element_rect(fill = "#FFFFFF", colour = NA)
   )
 ```
 

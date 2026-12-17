@@ -1,6 +1,7 @@
 ---
 title: "Rits"
 description: "An R Progran for Item Similarity Analysis."
+pending: "Coming in 2026"     # remove this line once the package is out
 order: 2
 ---
 

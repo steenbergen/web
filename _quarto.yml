@@ -22,24 +22,19 @@ website:
       - text: "Blog"
         href: blog.qmd
     right:
-      - icon: substack
+      - text: "Substack"
         href: https://augmentedinquiry.substack.com
-        aria-label: Substack
-      - icon: github
+      - text: "GitHub"
         href: https://github.com/steenbergen
-        aria-label: GitHub
-      - text: "{{< ai orcid >}}"
+      - text: "ORCID"
         href: https://orcid.org/0000-0002-5709-5165
-        aria-label: ORCID
-      - text: "{{< ai google-scholar >}}"
+      - text: "Scholar"
         href: https://scholar.google.com/citations?user=T03VQ4gAAAAJ
-        aria-label: Google Scholar
-      - text: "{{< ai osf >}}"
+      - text: "OSF"
         href: https://osf.io/2nczj/
-        aria-label: OSF
   page-footer:
-    center: |
-      © 2026 Marco Steenbergen · Built with [Quarto](https://quarto.org)
+    left: "© 2026 Marco Steenbergen"
+    right: "Built with [Quarto](https://quarto.org), set in Atkinson Hyperlegible"
 
 execute:
   freeze: auto
@@ -48,6 +43,8 @@ format:
   html:
     theme:
       - cosmo
-      - styles/theme.scss
+      - styles/lucid.scss
+    title-block-banner: true
+    highlight-style: a11y
     toc: true
     link-external-newwindow: true

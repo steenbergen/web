@@ -9,9 +9,7 @@ listing:
   date-format: "MMMM D, YYYY"
   max-description-length: 250
   feed: true
+subtitle: "Notes on methods, data, and code, with the code left in. For longer essays on using AI in research, see my Substack, [Augmented Inquiry](https://augmentedinquiry.substack.com)."
+page-layout: full
 toc: false
 ---
-
-Notes on methods, data, and code, with the code left in. For longer essays
-on using AI in research, see my Substack,
-[Augmented Inquiry](https://augmentedinquiry.substack.com).

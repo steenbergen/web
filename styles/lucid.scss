@@ -1,0 +1,247 @@
+/*-- scss:defaults --*/
+
+// =====================================================================
+// LUCID for the website. Same palette, typeface and building blocks as
+// the Lucid slides and documents (master copy: ~/Resources/lucid).
+// To re-colour, change the six values below.
+// =====================================================================
+
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400;1,700&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap');
+
+$ink:    #10243E;   // text
+$paper:  #FFFFFF;   // page background
+$blue:   #0072B2;   // navigation, title bands, links
+$amber:  #E69F00;   // highlight (fills only, never text)
+$tint:   #E8F1F8;   // light blue fill for boxes
+$rule:   #9FB3C4;   // quiet lines
+
+$font-family-sans-serif: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", "Helvetica Neue", Arial, sans-serif;
+$font-family-monospace:  "Atkinson Hyperlegible Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+$font-size-root: 17px;
+$headings-font-weight: 700;
+$headings-color: $ink;
+
+$primary:    $blue;
+$body-bg:    $paper;
+$body-color: $ink;
+$link-color: $blue;
+$link-decoration: underline;
+
+$navbar-bg: $blue;
+$navbar-fg: #ffffff;
+$navbar-hl: #ffffff;
+$footer-bg: $paper;
+$footer-fg: $ink;
+
+$code-block-bg: #F4F7FA;
+$code-color:    $ink;
+$code-bg:       #EDF2F6;
+$border-radius: 0;
+$border-radius-sm: 0;
+$border-radius-lg: 0;
+$card-border-radius: 0;
+$btn-border-radius: 0;
+
+$mermaid-bg-color:            $paper;
+$mermaid-edge-color:          $ink;
+$mermaid-node-fg-color:       $ink;
+$mermaid-fg-color:            $ink;
+$mermaid-fg-color--lighter:   $ink;
+$mermaid-fg-color--lightest:  $rule;
+$mermaid-font-family:         $font-family-sans-serif;
+$mermaid-label-bg-color:      $paper;
+$mermaid-label-fg-color:      $ink;
+$mermaid-node-bg-color:       $tint;
+
+/*-- scss:rules --*/
+
+body { line-height: 1.55; }
+main p, main li { max-width: 46em; }
+h2 { border-bottom: 0; margin-top: 2em; font-size: 1.75rem; }
+h3 { font-size: 1.3rem; }
+a { text-underline-offset: 0.15em; }
+main ul { list-style: square; }
+main ul li::marker { color: $blue; }
+main ul ul { list-style: circle; }
+:focus-visible { outline: 3px solid $amber; outline-offset: 2px; }
+
+// ---------- Navigation: one blue band with the page title below it -----
+.navbar { padding-top: 0.6rem; padding-bottom: 0.6rem; }
+.navbar-brand { font-weight: 700; font-size: 1.2rem; }
+.navbar .navbar-nav .nav-link {
+  font-weight: 700; color: #fff; padding: 0.55rem 0.75rem; text-decoration: none;
+}
+.navbar .navbar-nav .nav-link:hover { text-decoration: underline; color: #fff; }
+.navbar .navbar-nav .nav-link.active {           // current page: amber fill
+  background: $amber; color: $ink;
+}
+.navbar .navbar-nav.ms-auto .nav-link {           // profile links on the right
+  font-weight: 400; font-size: 0.85rem; text-decoration: underline; padding: 0.55rem 0.5rem;
+}
+.navbar #quarto-search .aa-DetachedSearchButton .aa-DetachedSearchButtonIcon svg { color: #fff; }
+
+// ---------- Page title band ---------------------------------------------
+.quarto-title-banner { margin-bottom: 2.5rem; padding-top: 2rem; padding-bottom: 2.4rem; color: #fff; }
+.quarto-title-banner h1.title { font-weight: 700; font-size: 2.6rem; line-height: 1.08; color: #fff; }
+.quarto-title-banner h1.title::after {
+  content: ""; display: block; width: 5.6rem; height: 0.6rem; background: $amber; margin: 1.05rem 0 1.1rem;
+}
+.quarto-title-banner .subtitle, .quarto-title-banner .description {
+  font-size: 1.12rem; max-width: 44em; color: #fff; margin-top: 1.1rem;
+}
+.quarto-title-banner a { color: #fff; }
+.quarto-title-banner .quarto-categories .quarto-category {   // category tags on posts
+  background: $paper !important; color: $ink !important; border: 1px solid $ink; opacity: 1;
+  text-transform: none; font-size: 0.8rem; padding: 0.1rem 0.6rem;
+}
+.quarto-title-banner .quarto-categories .quarto-category a { color: $ink !important; text-decoration: none; }
+.quarto-title-meta-heading { text-transform: none; font-weight: 700; color: $ink; opacity: 1; }
+#title-block-header.quarto-title-block.default .quarto-title-meta { margin-bottom: 1.5rem; }
+
+// ---------- Home page ------------------------------------------------------
+.lucid-wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.9rem; }
+.lucid-hero { background: $blue; color: #fff; padding: 2.6rem 0 3.3rem; }
+.lucid-hero-grid { display: flex; flex-wrap: wrap; gap: 2.4rem; align-items: center; }
+.lucid-hero-text { flex: 999 1 460px; min-width: 0; }
+.lucid-hero h1 { font-size: clamp(2.3rem, 5vw, 3.5rem); line-height: 1.02; font-weight: 700; color: #fff; margin: 0; }
+.lucid-hero h1::after {
+  content: ""; display: block; width: 7rem; height: 0.7rem; background: $amber; margin-top: 1.3rem;
+}
+.lucid-hero .lucid-hero-text > p { margin: 1.4rem 0 0; max-width: 34rem; }
+.lucid-hero .lead { font-size: 1.3rem; line-height: 1.35; font-weight: 400; }
+.lucid-hero .lucid-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1.6rem; }
+.lucid-hero .lucid-actions a {
+  display: inline-block; padding: 0.65rem 1.15rem; font-weight: 700; text-decoration: none;
+  background: #fff; color: $ink; border: 2px solid #fff;
+}
+.lucid-hero .lucid-actions a + a { background: transparent; color: #fff; }
+.lucid-hero .lucid-actions a:hover { text-decoration: underline; }
+.lucid-hero .lucid-portrait { flex: 1 1 300px; min-width: 0; max-width: 400px; margin: 0; }
+.lucid-hero .lucid-portrait img {
+  display: block; width: 100%; aspect-ratio: 450 / 344; object-fit: cover; border: 6px solid #fff;
+}
+.lucid-home { padding-bottom: 4rem; }
+.lucid-home h2 { margin: 0 0 0.9rem; }
+.lucid-cols { display: flex; flex-wrap: wrap; gap: 1.5rem 4rem; margin-top: 3.3rem; }
+.lucid-cols > .lucid-main { flex: 999 1 520px; min-width: 0; }
+.lucid-cols > .lucid-side { flex: 1 1 280px; min-width: 0; }
+.lucid-interests { margin-top: 3.3rem; }
+.lucid-interests ul {
+  list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+.lucid-interests li {
+  margin: 0; padding: 0.95rem 1.05rem; background: $tint; border: 2px solid $ink;
+  font-weight: 700; line-height: 1.3; max-width: none;
+}
+
+// ---------- Listings -----------------------------------------------------------
+// Teaching areas and software: tinted boxes; entries still to come are dashed.
+.lucid-cards { display: grid; gap: 1.4rem; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); align-items: start; }
+.lucid-card { padding: 1.05rem 1.2rem 1.2rem; background: $tint; border: 2px solid $ink; }
+.lucid-card h2 { margin: 0 0 0.45rem; font-size: 1.35rem; line-height: 1.2; }
+.lucid-card h2 a { color: $ink; }
+.lucid-card p { margin: 0; font-size: 0.95rem; max-width: none; }
+.lucid-card.pending { background: $paper; border-style: dashed; }
+.lucid-card .lucid-pending { margin-top: 0.7rem; font-size: 0.82rem; font-weight: 700; }
+
+// Papers, software: one card per entry, amber bar on top.
+.quarto-listing-default .quarto-post {
+  border: 2px solid $ink !important; border-top: 0.6rem solid $amber !important; padding: 1.2rem 1.4rem 1.3rem; margin-bottom: 1.4rem;
+}
+.quarto-listing-default .quarto-post .listing-title, .quarto-listing-default .quarto-post .listing-title a { font-size: 1.5rem; line-height: 1.2; font-weight: 700; }
+.quarto-listing-default .quarto-post .listing-title a, .quarto-grid-item .listing-title, .quarto-grid-item a { color: $ink; }
+.quarto-listing-default .quarto-post .metadata { font-weight: 700; }
+.quarto-post .listing-description, .quarto-post .delink { color: $ink; }
+div.quarto-post .listing-categories .listing-category, .quarto-grid-item .listing-category {
+  border: 1px solid $ink; color: $ink; background: $paper; opacity: 1; text-transform: none; font-size: 0.8rem;
+}
+
+.listing-category, .quarto-grid-item .listing-date, .quarto-grid-item .card-attribution { text-transform: none !important; }
+
+// Blog: grid of cards, amber bar on top.
+.quarto-grid-item.card { border: 2px solid $ink; border-top: 0.6rem solid $amber; background: $paper; }
+.quarto-grid-item .card-img-top { border-bottom: 1px solid $rule; }
+.quarto-grid-item .card-title { font-weight: 700; font-size: 1.2rem; line-height: 1.2; }
+.quarto-grid-item .listing-date, .quarto-grid-item .card-attribution { font-weight: 700; color: $ink; }
+.quarto-listing-category-title { font-weight: 700; }
+.quarto-listing-category .category { color: $blue; text-decoration: underline; }
+.quarto-listing-category .category.active { color: $ink; font-weight: 700; text-decoration: none; }
+
+// ---------- Buttons, callouts, footer ---------------------------------------------
+.btn-primary { background: $blue; border-color: $blue; font-weight: 700; &:hover { background: darken($blue, 8%); border-color: darken($blue, 8%); } }
+div.callout { border-left-width: 0.4em; }
+.nav-footer { border-top: 2px solid $ink; padding-top: 1rem; padding-bottom: 1.2rem; font-size: 0.85rem; }
+#TOC .nav-link.active, .sidebar nav[role="doc-toc"] ul > li > a.active { border-left: 3px solid $amber; color: $ink; font-weight: 700; }
+.sidebar nav[role="doc-toc"] ul > li > a { color: $ink; }
+
+// ---------- Shared with the Lucid documents ------------------------------------------
+// Block quotes (worked examples): a blue rule on the left
+#quarto-content main blockquote, #quarto-content main blockquote.blockquote {
+  border-left: 0.2em solid $blue; color: $ink; font-size: 1em; padding: 0.2em 0 0.2em 1em;
+}
+
+// Marker pen
+.hl {
+  background: linear-gradient(transparent 12%, rgba($amber, 0.6) 12%, rgba($amber, 0.6) 92%, transparent 92%);
+  padding: 0 0.12em; box-decoration-break: clone; -webkit-box-decoration-break: clone;
+}
+
+// Roadmap and free flow
+ol.roadmap, .flow > ul, .flow > ol {
+  display: flex; gap: 1.5em; list-style: none; margin: 1em 0; padding: 0; width: 100%; font-size: 0.88em;
+}
+ol.roadmap > li, .flow > ul > li, .flow > ol > li {
+  flex: 1 1 0; position: relative; margin: 0; padding: 0.55em 0.7em 0.7em; line-height: 1.25;
+  max-width: none; color: $ink;
+}
+ol.roadmap > li { background: $paper; border: 2px dashed $ink; }
+.flow > ul > li, .flow > ol > li { background: $tint; border: 2px solid $ink; }
+ol.roadmap > li:not(:last-child)::after,
+.flow > ul > li:not(:last-child)::after, .flow > ol > li:not(:last-child)::after {
+  content: ""; position: absolute; right: -1.2em; top: 50%; margin-top: -0.4em;
+  border: 0.4em solid transparent; border-left: 0.6em solid $ink; border-right: 0;
+}
+ol.roadmap .n { display: block; font-weight: 700; font-size: 0.85em; margin-bottom: 0.25em; }
+ol.roadmap .t { display: block; }
+ol.roadmap > li.done { background: $tint; border: 2px solid $ink; }
+ol.roadmap > li.done .n::after { content: "  \2713"; }
+ol.roadmap > li.now {
+  background: $ink; color: #fff; font-weight: 700; border: 2px solid $ink; box-shadow: 0 0.45em 0 0 $amber;
+}
+@media (max-width: 600px) { ol.roadmap, .flow > ul, .flow > ol { flex-direction: column; }
+  ol.roadmap > li::after, .flow li::after { display: none; } }
+
+// Boxes
+.activity, .key, .item, .box { margin: 1em 0; padding: 0.65em 1em; }
+.activity > :first-child, .key > :first-child, .item > :first-child, .box > :first-child { margin-top: 0; }
+.activity > :last-child, .key > :last-child, .item > :last-child, .box > :last-child { margin-bottom: 0; }
+.activity { background: $tint; border-left: 0.4em solid $blue; }
+.activity > p:first-child { font-weight: 700; color: darken($blue, 6%); }
+.key  { background: $paper; border: 2px solid $ink; border-top: 0.4em solid $amber; }
+.item { background: $paper; border: 1px solid $ink; font-family: Georgia, "Times New Roman", serif; }
+.box  { background: $tint; border: 2px solid $ink; }
+
+// Code: language tag and bar colour
+div.sourceCode { position: relative; border: 0; border-left: 0.3em solid $rule; border-radius: 0; }
+div.sourceCode:has(> pre.r)::after, div.sourceCode:has(> pre.python)::after,
+div.sourceCode:has(> pre.bash)::after, div.sourceCode:has(> pre.stata)::after {
+  position: absolute; right: 2.6em; top: 0; padding: 0.1em 0.6em;
+  font: 700 0.7em/1.5 $font-family-sans-serif; color: #fff; background: $ink;
+}
+div.sourceCode:has(> pre.r) { border-left-color: $blue; }
+div.sourceCode:has(> pre.r)::after { content: "R"; background: $blue; }
+div.sourceCode:has(> pre.python) { border-left-color: $amber; }
+div.sourceCode:has(> pre.python)::after { content: "Python"; background: $amber; color: $ink; }
+div.sourceCode:has(> pre.bash)::after  { content: "Shell"; }
+div.sourceCode:has(> pre.stata)::after { content: "Stata"; }
+
+// Tables
+main .table, main table { font-size: 0.92em; }
+main .table, main table thead th { border-bottom: 2px solid $ink; }
+main .table, main table tbody tr:last-child td { border-bottom: 2px solid $ink; }
+
+
+.pdf-only { display: none; }
+input[type="range"] { accent-color: $blue; }
+.quarto-title-banner .code-tools-button, .quarto-title-banner .code-tools-button i { color: #fff; }

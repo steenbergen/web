@@ -2,10 +2,9 @@
 title: "Teaching"
 listing:
   contents: teaching
-  type: grid
+  template: styles/lucid-cards.ejs
   sort: "order"
-  fields: [title, description]
+subtitle: "Notes and primers I have written that you may find useful. Many of these cover statistics and data science, while others focus on substantive topics."
+page-layout: full
 toc: false
 ---
-
-Notes and primers I have written that you may find useful. Many of these cover statistics and data science, while others focus on substantive topics.

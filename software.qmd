@@ -2,11 +2,9 @@
 title: "Software"
 listing:
   contents: software
-  type: default
+  template: styles/lucid-cards.ejs
   sort: "order"
-  fields: [title, description]
+subtitle: "Software I have developed or co-developed."
+page-layout: full
 toc: false
 ---
-
-Software I have developed or co-developed. Add a `.qmd` file to the
-`software/` folder for each package or tool.
