@@ -6,15 +6,15 @@
       version="2.0">
 <channel>
 <title>Marco Steenbergen</title>
-<link>https://steenbergen.github.io/web/blog.html</link>
-<atom:link href="https://steenbergen.github.io/web/blog.xml" rel="self" type="application/rss+xml"/>
+<link>https://marcosteenbergen.org/blog.html</link>
+<atom:link href="https://marcosteenbergen.org/blog.xml" rel="self" type="application/rss+xml"/>
 <description>Personal academic website</description>
 <generator>quarto-1.11.9</generator>
 <lastBuildDate>Sun, 01 Nov 2026 23:00:00 GMT</lastBuildDate>
 <item>
   <title>Population-averaged predictions from multilevel probit models</title>
   <dc:creator>Marco Steenbergen</dc:creator>
-  <link>https://steenbergen.github.io/web/posts/multilevel-binary/</link>
+  <link>https://marcosteenbergen.org/posts/multilevel-binary/</link>
   <description><![CDATA[ 
 
 
@@ -36,7 +36,7 @@
 <div id="fig-probit" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-probit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="https://steenbergen.github.io/web/posts/multilevel-binary/index_files/figure-html/fig-probit-1.png" class="img-fluid figure-img" width="384">
+<img src="https://marcosteenbergen.org/posts/multilevel-binary/index_files/figure-html/fig-probit-1.png" class="img-fluid figure-img" width="384">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-probit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;1: Probit Curve for a Linear Predictor
@@ -1368,7 +1368,7 @@ font-style: inherit;">observed</span>(d))</span></code></pre></div></div>
 <div id="fig-sim-probit" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-sim-probit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="https://steenbergen.github.io/web/posts/multilevel-binary/index_files/figure-html/fig-sim-probit-1.png" class="img-fluid figure-img" width="528">
+<img src="https://marcosteenbergen.org/posts/multilevel-binary/index_files/figure-html/fig-sim-probit-1.png" class="img-fluid figure-img" width="528">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-sim-probit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;3: Multilevel probit: plug-in versus population-averaged probability. Points are observed shares of ones (x2 = 0) with 95% confidence intervals.
@@ -1960,7 +1960,7 @@ font-style: inherit;">NA</span>)</span>
 <div id="fig-sim-slope" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-sim-slope-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="https://steenbergen.github.io/web/posts/multilevel-binary/index_files/figure-html/fig-sim-slope-1.png" class="img-fluid figure-img" width="528">
+<img src="https://marcosteenbergen.org/posts/multilevel-binary/index_files/figure-html/fig-sim-slope-1.png" class="img-fluid figure-img" width="528">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-sim-slope-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;4: Multilevel probit with a random slope: plug-in versus population-averaged probability (posterior median and 95% interval). Points are observed shares of ones (x2 = 0).
@@ -2159,7 +2159,7 @@ font-style: inherit;">observed</span>(d))</span></code></pre></div></div>
 <div id="fig-sim-logit" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-sim-logit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="https://steenbergen.github.io/web/posts/multilevel-binary/index_files/figure-html/fig-sim-logit-1.png" class="img-fluid figure-img" width="528">
+<img src="https://marcosteenbergen.org/posts/multilevel-binary/index_files/figure-html/fig-sim-logit-1.png" class="img-fluid figure-img" width="528">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-sim-logit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;5: Multilevel logit: plug-in versus population-averaged probability. The population-averaged curve is computed by numerical integration; the dotted curve is the approximation.
@@ -2265,7 +2265,7 @@ font-style: inherit;">1234</span>)</span></code></pre></div></div>
   <category>Multilevel models</category>
   <category>R</category>
   <category>Simulation</category>
-  <guid>https://steenbergen.github.io/web/posts/multilevel-binary/</guid>
+  <guid>https://marcosteenbergen.org/posts/multilevel-binary/</guid>
   <pubDate>Sun, 01 Nov 2026 23:00:00 GMT</pubDate>
 </item>
 </channel>
