@@ -9,7 +9,7 @@
 <link>https://marcosteenbergen.org/blog.html</link>
 <atom:link href="https://marcosteenbergen.org/blog.xml" rel="self" type="application/rss+xml"/>
 <description>Personal academic website</description>
-<generator>quarto-1.11.9</generator>
+<generator>quarto-1.11.10</generator>
 <lastBuildDate>Sun, 01 Nov 2026 23:00:00 GMT</lastBuildDate>
 <item>
   <title>Population-averaged predictions from multilevel probit models</title>

@@ -25,14 +25,14 @@
     "href": "teaching/machine-learning.html",
     "title": "Machine Learning",
     "section": "",
-    "text": "In interpretable machine learning, breakdown plots and Shap-values can be seen as different methods applied to a so-called coalition lattice. These notes show how to create a coalition lattice and how to derive different post-hoc interpretations from it, with a worked example on an ensemble of five trees (August 2026, 19 pages).\nPDF"
+    "text": "In interpretable machine learning, breakdown plots and Shap-values can be seen as different methods applied to a so-called coalition lattice. These notes show how to create a coalition lattice and how to derive different post-hoc interpretations from it, with a worked example on an ensemble of five trees (December 2026, 24 pages).\nRead online · PDF"
   },
   {
     "objectID": "teaching/machine-learning.html#coalition-lattices-for-interpretable-machine-learning",
     "href": "teaching/machine-learning.html#coalition-lattices-for-interpretable-machine-learning",
     "title": "Machine Learning",
     "section": "",
-    "text": "In interpretable machine learning, breakdown plots and Shap-values can be seen as different methods applied to a so-called coalition lattice. These notes show how to create a coalition lattice and how to derive different post-hoc interpretations from it, with a worked example on an ensemble of five trees (August 2026, 19 pages).\nPDF"
+    "text": "In interpretable machine learning, breakdown plots and Shap-values can be seen as different methods applied to a so-called coalition lattice. These notes show how to create a coalition lattice and how to derive different post-hoc interpretations from it, with a worked example on an ensemble of five trees (December 2026, 24 pages).\nRead online · PDF"
   },
   {
     "objectID": "software/brant.html",
@@ -172,14 +172,14 @@
     "href": "teaching/inference.html",
     "title": "Inference",
     "section": "",
-    "text": "R is an outstanding platform for maximum likelihood estimation. These notes describe the maxLik package, a wrapper that gives access to the most important hill-climbing algorithms and provides a convenient way of displaying results. The notes also include a brief discussion of Wald and profile confidence intervals, likelihood ratio tests, and simulation (October 2025).\nRead online · PDF"
+    "text": "R is an outstanding platform for maximum likelihood estimation. These notes describe the maxLik package, a wrapper that gives access to the most important hill-climbing algorithms and provides a convenient way of displaying results. The notes also include a brief discussion of Wald and profile confidence intervals, likelihood ratio tests, and simulation (December 2026, 24 pages).\nRead online · PDF"
   },
   {
     "objectID": "teaching/inference.html#a-primer-of-maximum-likelihood-programming-in-r",
     "href": "teaching/inference.html#a-primer-of-maximum-likelihood-programming-in-r",
     "title": "Inference",
     "section": "",
-    "text": "R is an outstanding platform for maximum likelihood estimation. These notes describe the maxLik package, a wrapper that gives access to the most important hill-climbing algorithms and provides a convenient way of displaying results. The notes also include a brief discussion of Wald and profile confidence intervals, likelihood ratio tests, and simulation (October 2025).\nRead online · PDF"
+    "text": "R is an outstanding platform for maximum likelihood estimation. These notes describe the maxLik package, a wrapper that gives access to the most important hill-climbing algorithms and provides a convenient way of displaying results. The notes also include a brief discussion of Wald and profile confidence intervals, likelihood ratio tests, and simulation (December 2026, 24 pages).\nRead online · PDF"
   },
   {
     "objectID": "teaching/foundations.html",
