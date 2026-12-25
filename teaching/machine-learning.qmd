@@ -10,6 +10,7 @@ In interpretable machine learning, breakdown plots and Shap-values can be seen
 as different methods applied to a so-called coalition lattice. These notes show
 how to create a coalition lattice and how to derive different post-hoc
 interpretations from it, with a worked example on an ensemble of five trees
-(August 2026, 19 pages).
+(December 2026, 24 pages).
 
+[Read online](../files/teaching/coalition-lattices.html) ·
 [PDF](../files/teaching/coalition-lattices.pdf)
