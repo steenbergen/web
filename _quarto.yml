@@ -1,10 +1,12 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - CNAME
 
 website:
   title: "Marco Steenbergen"
-  site-url: https://steenbergen.github.io/web
+  site-url: https://marcosteenbergen.org
   description: "Personal academic website"
   navbar:
     background: primary
